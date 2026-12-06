@@ -1,0 +1,22 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Runtime Data, SQLite DB & Secrets (never commit user photos or secrets)
+data/
+*.db
+*.sqlite3
+.session_secret
+
+# Auto-downloaded OpenCV ONNX Models (~39 MB; downloaded by backend/model_loader.py)
+models/*.onnx
+
+# Temporary test files & IDE
+tests/.tmp_data/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
